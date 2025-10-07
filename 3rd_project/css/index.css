@@ -1,0 +1,104 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: cursive;
+}
+body {
+  background: linear-gradient(to right, black, 80%, #959ca2);
+}
+.all {
+  height: 100vh;
+  width: 100vw;
+}
+.nav {
+  width: 100vw;
+  height: 10vh;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: black;
+  color: rgb(255 193 7);
+  font-size: 1.5rem;
+}
+.nav img {
+  height: auto;
+  width: 80px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.nav img:hover {
+  transform: scale(1.3);
+  transition: 0.5s;
+}
+.content {
+  height: 90vh;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.content2 {
+  width: 60vw;
+  height: 50vh;
+  background: linear-gradient(170deg, black, teal);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  color: white;
+  gap: 4.5rem;
+}
+.content2 div {
+  display: flex;
+  flex-direction: column;
+}
+
+.content2 button {
+  background-color: #212529;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.content2 button:hover {
+  background-color: #6c757d;
+  transition: 1s;
+}
+.amount {
+  width: 90%;
+  color: #959ca2;
+}
+.amount input {
+  background-color: transparent;
+  border: none;
+  border-bottom: 2px solid royalblue;
+  color: white;
+}
+.amount2 {
+  width: 60%;
+  gap: 1.2rem;
+}
+.amount3 {
+  width: 60%;
+  display: flex;
+  text-align: center;
+}
+.move1 {
+  position: relative;
+}
+
+.move1 img {
+  position: absolute;
+  left: -7%;
+  top: -25%;
+}
+.move2 {
+  position: relative;
+}
+
+.move2 img {
+  position: absolute;
+  left: -7%;
+  top: -25%;
+}
